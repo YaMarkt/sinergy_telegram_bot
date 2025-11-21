@@ -1,0 +1,10 @@
+aiofiles==24.1.0
+aiogram==3.22.0
+async-timeout==5.0.1
+charset-normalizer==3.4.4
+dotenv==0.9.9
+google-auth==2.41.1
+google-auth-oauthlib==1.2.3
+gspread==6.2.1
+python-dotenv==1.2.1
+asyncio==4.0.0
